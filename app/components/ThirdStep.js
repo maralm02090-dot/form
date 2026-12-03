@@ -12,7 +12,9 @@ export const ThirdStep = ({ back, info }) => {
       </div>
       <div className="w-[400px] h-[120px] border-gray-300 border-solid border-2 rounded-lg p-[15px]">
         <h1 className="text-black font-bold">{info.goal}</h1>
-        <p className="text-gray-500">🎂 30 нас · 📍 Ulaanbaatar</p>
+        <p className="text-gray-500">
+          🎂 {info.age} · 📍 {info.city}
+        </p>
         <button className="text-[#3a9966] pt-4">Засах</button>
       </div>
       <div className="w-full flex justify-between pl-5 pr-5">

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { useState } from "react";
 
-export const SecondStep = ({ handleOnChange, back }) => {
+export const SecondStep = ({ handleOnChange, errors, back }) => {
   const [isChecked, setIsChecked] = useState(false);
   return (
     <div className="bg-white shadow-md rounded-lg w-[500px] h-[450px] flex flex-col gap-5 items-center pt-7 mt-10">
@@ -14,6 +14,9 @@ export const SecondStep = ({ handleOnChange, back }) => {
             className="w-[200px] text-black p-[10px] border-gray-300 border-solid border-2 rounded-lg"
             type="text"
           ></input>
+          {errors.age && (
+            <p className="text-red-500 text-[13px]">{errors.age}</p>
+          )}
         </div>
         <div className="flex flex-col w-50%">
           <p className="text-gray-600 font-bold text-[14px]">Хот</p>
@@ -23,6 +26,9 @@ export const SecondStep = ({ handleOnChange, back }) => {
             className="w-[200px] text-black p-[10px] border-gray-300 border-solid border-2 rounded-lg"
             type="text"
           ></input>
+          {errors.city && (
+            <p className="text-red-500 text-[13px]">{errors.city}</p>
+          )}
         </div>
       </div>
       <div className="flex flex-col w-50% gap-4">
